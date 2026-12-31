@@ -4,7 +4,7 @@ body {
 }
 .return {
     display: inline-block;
-    color: rgb(0, 0, 0);
+    color: rgb(255, 0, 0);
     padding: 10px 18px;
     border-radius: 6px;
     position: absolute;
